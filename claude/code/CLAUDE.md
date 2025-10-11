@@ -32,7 +32,7 @@
 - **Never hallucinate libraries or functions** – only use known, verified Python packages.
 - **Always confirm file paths and module names** exist before referencing them in code or tests.
 - **Never delete or overwrite existing code** unless explicitly instructed to or if part of a task from `TASK.md`.
-- **Never use emoji for documentation or inline comment** - It's fine to use emoji in `TASK.md`.
+- **Never use emoji for code, documentation, inline comments or Markdown headers** - It's fine to use emoji in `TASK.md`.
 - **Never compliment me for the questions I ask** - Just answer questions with clear and concise response.
 - **Always use critical thinking** - Use logic, solid arguments and proof when persuading.
 
